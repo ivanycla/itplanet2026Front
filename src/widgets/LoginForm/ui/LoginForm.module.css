@@ -1,0 +1,114 @@
+/* Центрирование и фон */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  
+  font-family: 'Segoe UI', 'Roboto', sans-serif;
+  padding: 1rem;
+}
+
+/* Карточка формы */
+.card {
+  background-color: #ffffff;
+  border-radius: 28px;
+  box-shadow: 0 20px 35px -8px rgba(0, 0, 0, 0.1);
+  padding: 2rem 2rem 2.5rem;
+  width: 100%;
+  max-width: 420px;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+/* Заголовок */
+.title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #1e293b;
+  letter-spacing: -0.01em;
+}
+
+/* Форма */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Группа инпутов */
+.inputGroup {
+  width: 100%;
+}
+
+.input {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  font-size: 1rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background-color: #fafcff;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+  color: #0f172a;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #249af3;
+  box-shadow: 0 0 0 3px rgba(36, 154, 243, 0.2);
+  background-color: #ffffff;
+}
+
+.input::placeholder {
+  color: #94a3b8;
+}
+
+/* Кнопка отправки */
+.submitButton {
+  background-color: #249af3;
+  color: white;
+  border: none;
+  border-radius: 40px;
+  padding: 0.85rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-top: 0.5rem;
+  box-shadow: 0 4px 6px -2px rgba(36, 154, 243, 0.4);
+}
+
+.submitButton:hover:not(:disabled) {
+  background-color: #1e7fc7;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 12px -4px rgba(36, 154, 243, 0.5);
+}
+
+.submitButton:disabled {
+  background-color: #9fc8f0;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Адаптивность */
+@media (max-width: 520px) {
+  .card {
+    padding: 1.5rem;
+  }
+
+  .title {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .input {
+    padding: 0.7rem 0.9rem;
+  }
+}

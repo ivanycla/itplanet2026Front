@@ -1,0 +1,265 @@
+.container {
+  max-width: 1400px;
+  margin: 2rem auto;
+  padding: 1rem;
+ 
+  min-height: 100vh;
+  font-family: 'Segoe UI', 'Roboto', sans-serif;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #0f172a;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: white;
+  border-radius: 28px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.1);
+}
+
+.cardHeader {
+  padding: 1rem 1.5rem;
+  background: #f8fafc;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.titleCard {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 0;
+  color: #0f172a;
+  flex: 1;
+}
+
+.status {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.25rem 0.6rem;
+  border-radius: 40px;
+}
+.open {
+  background-color: #10b981;
+  color: white;
+}
+.closed {
+  background-color: #ef4444;
+  color: white;
+}
+
+.cardBody {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  flex: 1;
+}
+
+.meta {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+.type, .format {
+  background: #f1f5f9;
+  padding: 0.25rem 0.75rem;
+  border-radius: 40px;
+  font-size: 0.8rem;
+  color: #1e293b;
+}
+.salary {
+  background: #d1fae5;
+  color: #065f46;
+  padding: 0.25rem 0.75rem;
+  border-radius: 40px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.description {
+  color: #334155;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.location {
+  font-size: 0.85rem;
+  color: #475569;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.date {
+  font-size: 0.8rem;
+  color: #64748b;
+}
+
+.cardFooter {
+  padding: 1rem 1.5rem;
+  background: #f8fafc;
+  border-top: 1px solid #e2e8f0;
+  display: flex;
+  gap: 0.75rem;
+  justify-content: flex-end;
+}
+
+.editBtn, .archiveBtn {
+  border: none;
+  border-radius: 40px;
+  padding: 0.4rem 1rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.editBtn {
+  background-color: #f1f5f9;
+  color: #1e293b;
+}
+.editBtn:hover {
+  background-color: #e2e8f0;
+}
+.archiveBtn {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+.archiveBtn:hover {
+  background-color: #fde68a;
+}
+
+.loading, .error, .empty {
+  text-align: center;
+  padding: 2rem;
+  background: white;
+  border-radius: 24px;
+  margin: 2rem auto;
+  max-width: 400px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+.error {
+  color: #dc2626;
+  border-left: 4px solid #dc2626;
+}
+.empty {
+  color: #64748b;
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* Добавить в существующий файл */
+
+.deletedCard {
+  opacity: 0.6;
+  background: #f1f5f9;
+  filter: grayscale(0.1);
+}
+
+/* Стили для статусов */
+.archived {
+  background-color: #f97316;
+  color: white;
+}
+.deleted {
+  background-color: #64748b;
+  color: white;
+}
+
+/* Кнопки */
+.restoreBtn {
+  background-color: #10b981;
+  color: white;
+  border: none;
+  border-radius: 40px;
+  padding: 0.4rem 1rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.restoreBtn:hover:not(:disabled) {
+  background-color: #059669;
+}
+.deleteBtn {
+  background-color: #ef4444;
+  color: white;
+}
+.deleteBtn:hover:not(:disabled) {
+  background-color: #dc2626;
+}
+.archiveBtn {
+  background-color: #f97316;
+  color: white;
+}
+.archiveBtn:hover:not(:disabled) {
+  background-color: #ea580c;
+}
+.editBtn, .archiveBtn, .deleteBtn, .restoreBtn {
+  border: none;
+  border-radius: 40px;
+  padding: 0.4rem 1rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.editBtn {
+  background-color: #f1f5f9;
+  color: #1e293b;
+}
+.editBtn:hover:not(:disabled) {
+  background-color: #e2e8f0;
+}
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+/* Контейнер для изображения */
+.imageContainer {
+  width: 100%;
+  height: 180px;          /* фиксированная высота */
+  overflow: hidden;
+  background: #f1f5f9;    /* фон на случай отсутствия картинки */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Само изображение */
+.imageContainer img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;      /* картинка заполняет контейнер, обрезается, но сохраняет пропорции */
+  transition: transform 0.2s;
+}
+
+/* Плейсхолдер, если изображения нет */
+.placeholderIcon {
+  font-size: 3rem;
+  color: #94a3b8;
+}

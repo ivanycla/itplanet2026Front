@@ -1,0 +1,470 @@
+.container {
+  max-width: 1400px;
+
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 2rem;
+  font-family: 'Segoe UI', 'Roboto', sans-serif;
+  background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 100%);
+  min-height: 100vh;
+  min-width: 100vw;
+  padding: 0 50px;
+}
+
+/* Левая колонка (компания) */
+.leftColumn {
+    margin-top: 10px;
+  background: white;
+  border-radius: 28px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  height: fit-content;
+}
+
+.companyCard {
+  text-align: center;
+}
+
+.companyLogo {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  margin: 0 auto 1rem;
+  border-radius: 60px;
+  background: #f8fafc;
+  padding: 0.5rem;
+}
+
+.logoPlaceholder {
+  width: 120px;
+  height: 120px;
+  background: linear-gradient(135deg, #e0f2fe, #bae6fd);
+  border-radius: 60px;
+  margin: 0 auto 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+}
+
+.companyName {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0.5rem 0;
+  color: #0f172a;
+}
+
+.companyWebsite {
+  display: inline-block;
+  color: #249af3;
+  text-decoration: none;
+  margin-bottom: 1rem;
+  word-break: break-all;
+}
+
+.companyWebsite:hover {
+  text-decoration: underline;
+}
+
+.companyDescription {
+  color: #334155;
+  line-height: 1.5;
+  text-align: left;
+}
+
+/* Центральная колонка (вакансия) */
+.centerColumn {
+  background: white;
+  border-radius: 28px;
+  padding: 1.5rem;
+  margin: 10px 0;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 0 1rem;
+  color: #0f172a;
+}
+
+.meta {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.salary {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #10b981;
+  background: #d1fae5;
+  padding: 0.25rem 0.75rem;
+  border-radius: 40px;
+}
+
+.type, .format {
+  background: #f1f5f9;
+  padding: 0.25rem 0.75rem;
+  border-radius: 40px;
+  font-size: 0.9rem;
+  color: #1e293b;
+}
+
+.location {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  color: #475569;
+}
+
+.description h4 {
+  font-size: 1.2rem;
+  margin: 1rem 0 0.5rem;
+  color: #0f172a;
+}
+
+.description p {
+  color: #334155;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+/* Правая колонка (дополнительно) */
+.rightColumn {
+  background: white;
+  border-radius: 28px;
+  padding: 1.5rem;
+  margin-top: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  height: fit-content;
+}
+
+.infoCard {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.dates p {
+  margin: 0.5rem 0;
+  font-size: 0.9rem;
+  color: #1e293b;
+}
+
+.dates span {
+  font-weight: 600;
+}
+
+.status {
+  text-align: center;
+}
+
+.statusBadge {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 40px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.open {
+  background-color: #10b981;
+  color: white;
+}
+
+.closed {
+  background-color: #ef4444;
+  color: white;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.favoriteBtn, .applyBtn {
+  border: none;
+  border-radius: 40px;
+  padding: 0.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.favoriteBtn {
+  background-color: #f1f5f9;
+  color: #1e293b;
+  border: 1px solid #e2e8f0;
+}
+
+.favoriteBtn:hover {
+  background-color: #e2e8f0;
+  transform: translateY(-1px);
+}
+
+.applyBtn {
+  background-color: #249af3;
+  color: white;
+  box-shadow: 0 2px 6px rgba(36, 154, 243, 0.3);
+}
+
+.applyBtn:hover {
+  background-color: #1e7fc7;
+  transform: translateY(-1px);
+}
+
+/* Загрузка и ошибка */
+.loading, .error {
+  text-align: center;
+  padding: 2rem;
+  background: white;
+  border-radius: 24px;
+  margin: 2rem auto;
+  max-width: 400px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.error {
+  color: #dc2626;
+  border-left: 4px solid #dc2626;
+}
+
+/* Адаптивность */
+@media (max-width: 992px) {
+  .container {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .leftColumn, .centerColumn, .rightColumn {
+    width: 100%;
+  }
+}
+/* ... предыдущие стили остаются без изменений ... */
+
+/* Левая колонка (компания + фото) */
+.leftColumn {
+  background: white;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Фото офиса */
+.officePhoto {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  background: #e2e8f0;
+}
+
+.officeImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.photoPlaceholder {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #e0f2fe, #bae6fd);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  color: #1e293b;
+}
+
+/* Информация о компании */
+.companyCard {
+  padding: 1.5rem;
+  text-align: center;
+  background: white;
+}
+
+.companyLogoWrapper {
+  margin-bottom: 1rem;
+}
+
+.companyLogo {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  border-radius: 50%;
+  background: #f8fafc;
+  padding: 0.5rem;
+  margin: 0 auto;
+}
+
+.logoPlaceholder {
+  width: 100px;
+  height: 100px;
+  background: linear-gradient(135deg, #e0f2fe, #bae6fd);
+  border-radius: 50%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+}
+
+.companyName {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0.5rem 0;
+  color: #0f172a;
+}
+
+.companyWebsite {
+  display: inline-block;
+  color: #249af3;
+  text-decoration: none;
+  margin-bottom: 1rem;
+  word-break: break-all;
+}
+
+.companyWebsite:hover {
+  text-decoration: underline;
+}
+
+.companyDescription {
+  color: #334155;
+  line-height: 1.5;
+  text-align: left;
+  margin-top: 0.5rem;
+}
+.detailsBtn{
+      border: none;
+  border-radius: 40px;
+  padding: 0.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+    background-color: #249af3;
+  color: white;
+  box-shadow: 0 2px 6px rgba(36, 154, 243, 0.3);
+}
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  backdrop-filter: blur(4px);
+}
+
+.applyModal {
+  background: white;
+  border-radius: 28px;
+  width: 90%;
+  max-width: 500px;
+  padding: 1.5rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  font-family: 'Segoe UI', 'Roboto', sans-serif;
+}
+
+.applyModal h3 {
+  margin: 0 0 1rem;
+  font-size: 1.5rem;
+  color: #0f172a;
+}
+
+.applyModal textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  resize: vertical;
+  margin-bottom: 1rem;
+  box-sizing: border-box;
+}
+
+.modalActions {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+}
+
+.modalActions button {
+  padding: 0.5rem 1rem;
+  border-radius: 40px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: background 0.2s;
+}
+
+.modalActions button:first-child {
+  background-color: #f1f5f9;
+  color: #1e293b;
+}
+.modalActions button:first-child:hover {
+  background-color: #e2e8f0;
+}
+.modalActions button:last-child {
+  background-color: #249af3;
+  color: white;
+}
+.modalActions button:last-child:hover:not(:disabled) {
+  background-color: #1e7fc7;
+  transform: translateY(-1px);
+}
+.modalActions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.recommendBtn {
+  background-color: #ffffff;
+  color: #249af3;
+  border: 2px solid #249af3;
+  border-radius: 40px;
+  padding: 0.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.recommendBtn:hover {
+  background-color: #f0f9ff;
+  transform: translateY(-1px);
+}
+
+.friendSelect {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  margin-top: 0.5rem;
+  font-family: inherit;
+}
+
+.field label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+.confirmRecommendBtn {
+  background-color: #10b981 !important; /* Зеленая кнопка для успеха */
+  color: white !important;
+}
+
+.confirmRecommendBtn:hover:not(:disabled) {
+  background-color: #059669 !important;
+}
+.detailsBtn{
+    margin-top: 10px;
+}

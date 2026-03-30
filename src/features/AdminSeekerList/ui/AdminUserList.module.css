@@ -1,0 +1,52 @@
+.container {
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.searchInput {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 300px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th, .table td {
+  text-align: left;
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.resumeCell {
+  color: #666;
+  font-size: 14px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.editBtn, .banBtn {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-size: 18px;
+  transition: transform 0.2s;
+}
+
+.banBtn:hover {
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 5px red);
+}

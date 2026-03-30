@@ -1,0 +1,53 @@
+/* widgets/VacancyFilters/ui/VacancyFilters.module.css */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+  justify-content: center;
+  align-items: center;
+}
+.filterInput, .filterSelect {
+  padding: 0.5rem 1rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 40px;
+  font-size: 0.9rem;
+  background: white;
+  min-width: 140px;
+}
+.filterInput:focus, .filterSelect:focus {
+  outline: none;
+  border-color: #249af3;
+  box-shadow: 0 0 0 2px rgba(36, 154, 243, 0.2);
+}
+.searchBtn, .resetBtn {
+  border: none;
+  border-radius: 40px;
+  padding: 0.5rem 1.2rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.searchBtn {
+  background-color: #249af3;
+  color: white;
+}
+.searchBtn:hover {
+  background-color: #1e7fc7;
+}
+.resetBtn {
+  background-color: #f1f5f9;
+  border: 1px solid #e2e8f0;
+}
+.resetBtn:hover {
+  background-color: #e2e8f0;
+}
+@media (max-width: 768px) {
+  .filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .filterInput, .filterSelect, .searchBtn, .resetBtn {
+    width: 100%;
+  }
+}
